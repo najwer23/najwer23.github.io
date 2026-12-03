@@ -1323,20 +1323,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@kurkle/color@npm:^0.3.0":
-  version: 0.3.4
-  resolution: "@kurkle/color@npm:0.3.4"
-  checksum: 10c0/0e9fd55c614b005c5f0c4c755bca19ec0293bc7513b4ea3ec1725234f9c2fa81afbc78156baf555c8b9cb0d305619253c3f5bca016067daeebb3d00ebb4ea683
-  languageName: node
-  linkType: hard
-
-"@kurkle/color@npm:^0.6.6":
-  version: 0.6.6
-  resolution: "@kurkle/color@npm:0.6.6"
-  checksum: 10c0/ce7c1393621b5c8d51e51478ddb2390259af13e2673b5e10f145a468a5efc686e8c0072b6941fe58299817fac8f62576a7bdd4ab6ea218c9d85817e53b71bec8
-  languageName: node
-  linkType: hard
-
 "@nodelib/fs.scandir@npm:2.1.5":
   version: 2.1.5
   resolution: "@nodelib/fs.scandir@npm:2.1.5"
@@ -1908,15 +1894,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/chart.js@npm:^4.0.1":
-  version: 4.0.1
-  resolution: "@types/chart.js@npm:4.0.1"
-  dependencies:
-    chart.js: "npm:*"
-  checksum: 10c0/bd2df86ce1eea2dfcd29123eccef3b0a257c2ab2d5e24674a859b60133453b808fe32b4c924f2de793e8975ef3525416e79ba5f9d35862e4e064678d0afd2d42
-  languageName: node
-  linkType: hard
-
 "@types/estree@npm:1.0.9, @types/estree@npm:^1.0.0":
   version: 1.0.9
   resolution: "@types/estree@npm:1.0.9"
@@ -2317,24 +2294,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chart.js@npm:*":
-  version: 4.5.1
-  resolution: "chart.js@npm:4.5.1"
-  dependencies:
-    "@kurkle/color": "npm:^0.3.0"
-  checksum: 10c0/3f2a11dcaae9079e8e6b8ad077e2ae311f04996f9da14815730891e66215ee8b5f2c0eb70b5a156e5bde0f89a41bae13506dc6153e50fd22dcb282b21eec706f
-  languageName: node
-  linkType: hard
-
-"chart.js@npm:^4.6.2":
-  version: 4.6.2
-  resolution: "chart.js@npm:4.6.2"
-  dependencies:
-    "@kurkle/color": "npm:^0.6.6"
-  checksum: 10c0/ec73e734cfaa043c5f4511c77ce3056f624e307be922c0e8919e0be7c8cc636c76049c746f166ecb4dc1b0331b448e0e46e52e76f6bbe6fd55c8942725d5db91
-  languageName: node
-  linkType: hard
-
 "chownr@npm:^3.0.0":
   version: 3.0.0
   resolution: "chownr@npm:3.0.0"
@@ -2401,13 +2360,13 @@ __metadata:
   linkType: hard
 
 "cross-spawn@npm:^7.0.6":
-  version: 7.0.6
-  resolution: "cross-spawn@npm:7.0.6"
+  version: 7.1.2
+  resolution: "cross-spawn@npm:7.1.2"
   dependencies:
     path-key: "npm:^3.1.0"
     shebang-command: "npm:^2.0.0"
     which: "npm:^2.0.1"
-  checksum: 10c0/053ea8b2135caff68a9e81470e845613e374e7309a47731e81639de3eaeb90c3d01af0e0b44d2ab9d50b43467223b88567dfeb3262db942dc063b9976718ffc1
+  checksum: 10c0/cecdc14aceff68436dd7472d0a64dc26c7e60bdd976089380c0ec2fccb8fe6ac31a9c4832f573f28b4b6e4c8c091baae8ea93ce4254ad26934b590cad26680d1
   languageName: node
   linkType: hard
 
@@ -3890,18 +3849,15 @@ __metadata:
     "@biomejs/biome": "npm:2.6.10"
     "@tanstack/react-query": "npm:^5.108.4"
     "@tanstack/react-query-persist-client": "npm:^5.108.4"
-    "@types/chart.js": "npm:^4.0.1"
     "@types/leaflet": "npm:^1.9.23"
     "@types/node": "npm:^26.6.11"
     "@types/react": "npm:^19.3.3"
     "@types/react-dom": "npm:^19.3.0"
     "@vitejs/plugin-react": "npm:^6.3.1"
-    chart.js: "npm:^4.6.2"
     gh-pages: "npm:^6.3.0"
     leaflet: "npm:1.9.4"
-    najwer23morsels: "npm:^2.0.31"
+    najwer23morsels: "npm:^2.0.32"
     react: "npm:^19.3.1"
-    react-chartjs-2: "npm:6.0.0"
     react-dom: "npm:^19.3.1"
     react-leaflet: "npm:5.0.0"
     react-router-dom: "npm:^7.18.7"
@@ -3914,13 +3870,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"najwer23morsels@npm:^2.0.31":
-  version: 2.0.31
-  resolution: "najwer23morsels@npm:2.0.31"
+"najwer23morsels@npm:^2.0.32":
+  version: 2.0.32
+  resolution: "najwer23morsels@npm:2.0.32"
   peerDependencies:
     react: ^19.2.4
     react-dom: ^19.2.4
-  checksum: 10c0/43c8afbe0591183829508e70699ee96bce963a481c6dd6fb7bc00eb510b22a255adaacbcc4e253570bcd37ae4439d0146a55a03096e78a6f8a5bb4c5b9dc7414
+  checksum: 10c0/4bc19a735c8e6655f61dbeefe38815226d28edf58d2cc5ae865541fed3248666e47e1f9af72228f9f88786d25b0f8de5fc9f69c31c494475c8f27881817cde14
   languageName: node
   linkType: hard
 
@@ -4209,16 +4165,6 @@ __metadata:
   version: 1.2.3
   resolution: "queue-microtask@npm:1.2.3"
   checksum: 10c0/900a93d3cdae3acd7d16f642c29a642aea32c2026446151f0778c62ac089d4b8e6c986811076e1ae180a694cedf077d453a11b58ff0a865629a4f82ab558e102
-  languageName: node
-  linkType: hard
-
-"react-chartjs-2@npm:6.0.0":
-  version: 6.0.0
-  resolution: "react-chartjs-2@npm:6.0.0"
-  peerDependencies:
-    chart.js: ^4.1.1
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/b4e0faf8a221692ee7f1fc53c027258cfa0d64a8058ebf180d607247fcbe5bcdf7e70190fdade14fae3c204ebd677e7b15c2fb45804b910f461848efd5adc693
   languageName: node
   linkType: hard
 
