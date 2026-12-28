@@ -1,4 +1,4 @@
-import type { FetchClientBaseResponse } from './fetchClient.types';
+import type { FetchClientBaseResponse } from './FetchClient.types';
 
 export const fetchClientExecute = async <TResponse extends FetchClientBaseResponse = FetchClientBaseResponse>(
   url: URL,

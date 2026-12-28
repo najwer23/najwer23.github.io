@@ -1,5 +1,5 @@
 import { storageItemGet } from '@app/storage/storageItemGet';
-import type { FetchClientConfigOptions } from './fetchClient.types';
+import type { FetchClientConfigOptions } from './FetchClient.types';
 
 export const fetchClientConfig = <TBody>(options?: FetchClientConfigOptions<TBody>): RequestInit => {
   const { method = 'GET', body = {}, headers = {} } = options || {};

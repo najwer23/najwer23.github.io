@@ -1,4 +1,4 @@
-import { fetchClientExecuteExternal } from '@app/fetchClient/fetchClientExecuteExternal';
+import { fetchClientExecuteExternal } from '@app/fetchclient/fetchClientExecuteExternal';
 import type { BlogManifest, BlogPost } from './Blog.types';
 
 const blogFileUrl = (fileName: string) =>
