@@ -108,3 +108,9 @@ mise latest yarn
 **LinkedIn:** https://www.linkedin.com/in/najwer23  
 **LeetCode:** https://leetcode.com/najwer23  
 **NPM:** https://www.npmjs.com/~najwer23
+
+## License
+
+Copyright (C) 2026 Mariusz Najwer (najwer23)
+
+The code is licensed under GPL-3.0-or-later. See [LICENSE](LICENSE).

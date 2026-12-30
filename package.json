@@ -12,6 +12,7 @@
     "yarn",
     "PWA"
   ],
+  "license": "GPL-3.0-or-later",
   "homepage": "https://najwer23.github.io/",
   "author": "Mariusz Najwer",
   "type": "module",
