@@ -106,6 +106,7 @@ export const Contact: React.FC = () => {
               <MapContainer
                 center={[51.094598, 17.020876]}
                 zoom={13}
+                scrollWheelZoom={false}
                 style={{ height: '418px' }}
                 closePopupOnClick={false}
                 attributionControl={false}
